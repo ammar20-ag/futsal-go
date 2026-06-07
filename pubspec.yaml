@@ -1,0 +1,30 @@
+name: futsalgo
+description: FutsalGo - Aplikasi Booking Lapangan Futsal
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  google_fonts: ^6.1.0
+  fl_chart: ^0.66.0
+  intl: ^0.19.0
+  shared_preferences: ^2.5.3
+  provider: ^6.1.2
+  google_sign_in: ^6.3.0
+  firebase_core: ^3.15.1
+  firebase_messaging: ^15.0.0
+  cloud_firestore: ^5.6.10
+  firebase_database: ^11.0.0
+  firebase_auth: ^5.6.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true

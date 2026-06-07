@@ -1,0 +1,91 @@
+{
+  "project_info": {
+    "project_number": "634623768333",
+    "firebase_url": "https://futsalgo-4df34-default-rtdb.firebaseio.com",
+    "project_id": "futsalgo-4df34",
+    "storage_bucket": "futsalgo-4df34.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:634623768333:android:ed6f39135bb21a58e0a244",
+        "android_client_info": {
+          "package_name": "com.example.futsalgo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "634623768333-gqv6klt3gh1psv840nr9ku7cnj6mbqup.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDiEG4-Q74q2TSHUMRMJqcaC1H07IrYm2Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "634623768333-gqv6klt3gh1psv840nr9ku7cnj6mbqup.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "634623768333-e4pbel43h7nhpjrq9e8rct3r31k8a9lm.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.futsalGo"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:634623768333:android:3ee4433dc96615b2e0a244",
+        "android_client_info": {
+          "package_name": "com.example.futsalgo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "634623768333-enuu5flfta88aoqia3rcoaa60uh5sj1u.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.futsalgo",
+            "certificate_hash": "5e9fb99084e0601a0a7a5ec223b4ef670bffea7a"
+          }
+        },
+        {
+          "client_id": "634623768333-gqv6klt3gh1psv840nr9ku7cnj6mbqup.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDiEG4-Q74q2TSHUMRMJqcaC1H07IrYm2Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "634623768333-gqv6klt3gh1psv840nr9ku7cnj6mbqup.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "634623768333-e4pbel43h7nhpjrq9e8rct3r31k8a9lm.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.futsalGo"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
